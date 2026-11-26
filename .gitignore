@@ -20,3 +20,6 @@ models/
 *.tmp
 *.log
 *.csv
+!results/
+!results/**
+

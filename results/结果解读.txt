@@ -1,0 +1,8 @@
+A09 自动分析（仅当前数据与当前训练预算）
+
+paired_gain.csv：相同种子的改进减基线；均值≥0.3 dB 仅表示当前观察满足数值目标。
+至少3种子是重复实验要求，不等于统计显著；少于3种子不能作为正式重复实验。
+per_image_gain_sorted.csv：从收益最差到最好排列，负数是失败案例。
+domain_gap.csv：双三次条件PSNR减去退化条件PSNR。
+prediction_metrics.json 在每个 evaluation 子目录；预测器只在验证图片拟合。
+模拟退化结果不能直接证明真实拍摄效果。NIQE与主观观察需另行报告。
